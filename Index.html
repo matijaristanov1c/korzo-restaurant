@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Korzo kuhinja & bar Užice – Srpska kuhinja, jelovnik i karta pića</title>
+
+  <!-- Opis ~155 karaktera -->
+  <meta name="description" content="Korzo kuhinja & bar u Užicu – autentična srpska kuhinja, posni meni, jelovnik i karta pića. Dođite u centar grada ili pogledajte PDF meni online.">
+
+  <!-- Kanonički URL -->
+  <link rel="canonical" href="https://www.korzouzice.rs/">
+
+  <!-- Robots / autor / tema -->
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Korzo kuhinja & bar">
+  <meta name="theme-color" content="#000">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Korzo kuhinja & bar – Užice">
+  <meta property="og:description" content="Autentična srpska kuhinja u srcu Užica. Pogledajte naš meni i posetite nas.">
+  <meta property="og:url" content="https://www.korzouzice.rs/">
+  <meta property="og:image" content="https://www.korzouzice.rs/korzo-bg.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:locale" content="sr_RS">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Korzo kuhinja & bar – Užice">
+  <meta name="twitter:description" content="Autentična srpska kuhinja u Užicu – pogledajte meni i posetite nas!">
+  <meta name="twitter:image" content="https://www.korzouzice.rs/korzo-bg.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Preconnect / Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Ikonice -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <!-- Preload hero (brži LCP) -->
+  <link rel="preload" as="image" href="/hero-bg.jpg">
+
+  <!-- Sitemap referenca -->
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <!-- JSON-LD: Restaurant (prošireno) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://www.korzouzice.rs/#restaurant",
+    "name": "Korzo kuhinja & bar",
+    "image": "https://www.korzouzice.rs/korzo-bg.jpg",
+    "url": "https://www.korzouzice.rs/",
+    "telephone": "+381643333653",
+    "servesCuisine": "Srpska kuhinja",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Димитрија Туцовића 64",
+      "addressLocality": "Užice",
+      "postalCode": "31000",
+      "addressCountry": "RS"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 43.8562798,
+      "longitude": 19.8406749
+    },
+    "openingHoursSpecification": [
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"00:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"01:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"00:00"}
+    ],
+    "sameAs": ["https://www.instagram.com/korzoue"],
+    "hasMenu": [
+      {"@type":"Menu","name":"Posni meni","url":"https://www.korzouzice.rs/pdf/meni-jelovnik.pdf"},
+      {"@type":"Menu","name":"Jelovnik","url":"https://www.korzouzice.rs/pdf/meni-jelovnik.pdf"},
+      {"@type":"Menu","name":"Karta pića","url":"https://www.korzouzice.rs/pdf/meni-karta-pica.pdf"}
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #231f20;       /* ista boja kao logo */
+      --primary-hover: #3a3637; /* malo svetlija nijansa za hover */
+      --white: #fff;
+      --grey: #f2f2f2;
+      --max-width: 1100px;
+    }
+    /* Base */
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    body{
+      font-family:'Manrope',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:var(--grey); color:var(--primary); line-height:1.65
+    }
+    a{text-decoration:none;color:inherit}
+    .page-wrapper{max-width:var(--max-width);margin:3rem auto;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.1);overflow:hidden}
+    .container{max-width:var(--max-width);margin:0 auto;padding:0 1rem}
+    section{padding:3rem 1rem}
+    .section-title{font-family:'Outfit',sans-serif;font-weight:700;font-size:2rem;letter-spacing:.5px;text-align:center;margin-bottom:2rem}
+    /* Header / nav */
+    header{background:var(--primary);position:relative}
+    .nav-bar{display:flex;justify-content:space-between;align-items:center;padding:1rem}
+    .logo{font-size:1.5rem;font-weight:700;color:#fff}
+    nav ul{list-style:none;display:flex;gap:1rem}
+    nav a{color:#fff;font-weight:600;font-size:.95rem}
+    .menu-toggle{display:none;flex-direction:column;cursor:pointer;z-index:200}
+    .menu-toggle span{width:24px;height:3px;background:#fff;margin:4px 0;border-radius:2px}
+    /* Dugme */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: .75rem 1.5rem;
+      background: #000;        /* crna pozadina za sve */
+      color: #fff;
+      border-radius: 6px;
+      font-weight: 700;
+      transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+    .btn:hover {
+      background: #333;        /* tamno siva na hover */
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    }
+    /* Hero */
+    .hero{position:relative;height:560px;overflow:hidden}
+    .hero-bg{
+      position:absolute;inset:0;--y:0px;
+      background:linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url('hero-bg.jpg') center/cover no-repeat;
+      background-position:center calc(50% + var(--y)); will-change:background-position;}
+    /* HERO overlay – centriranje */
+    .hero-overlay{position:absolute;inset:0;/*zauzme ceo hero*/display:flex;flex-direction:column;align-items:center;/*centar horizontalno*/justify-content:center;/*centar vertikalno*/text-align:center;color:#fff;padding:0 1rem;max-width:800px;margin:0 auto;/* da max-width stoji u sredini */}
+    .hero-overlay h1{font-family:'Outfit',sans-serif;font-weight:700;font-size:2.3rem;margin-bottom:1rem;text-shadow:0 2px 8px rgba(0,0,0,.5);}
+    .hero-overlay p{font-size:1.125rem;margin-bottom:1.5rem;text-shadow:0 2px 8px rgba(0,0,0,.5);}
+
+    /* (po želji) na mobilnom malo zbijenije */
+    @media (max-width:768px){.hero-overlay{ padding:0 1rem; }.hero-overlay h1{ font-size:1.4rem; }.hero-overlay p{ font-size:.9rem; margin-bottom:.75rem; }}
+    p{font-size:1.125rem;margin-bottom:1.5rem;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+    /* Reveal */
+    .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    /* O nama */
+    #about{background:var(--grey)}
+    #about p{max-width:700px;margin:0 auto 1rem;text-align:center;font-size:1.15rem;line-height:1.8;color:#222}
+    /* Meni kartice */
+    #meni{text-align:center;background:#fff}
+    .tri-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+    .mini-tile{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#eee;border:1px solid #e6e6e6;box-shadow:0 12px 28px rgba(0,0,0,.10);display:flex;align-items:center;justify-content:center;color:#111;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,filter .22s ease}
+    .mini-tile:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(0,0,0,.16);border-color:#d8d8d8;filter:saturate(1.05)}
+    .mini-tile::before{content:"";position:absolute;inset:0;background-image:var(--bg);background-position:var(--pos,center);background-size:var(--fit,cover);background-repeat:no-repeat;transform:scale(1.04);transition:transform .6s ease;z-index:0}
+    .mini-tile:hover::before{transform:scale(1.09)}
+    .mini-tile .overlay{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,.65);color:#fff;padding:.6rem 1rem;font-size:.95rem;font-weight:600;display:flex;align-items:center;justify-content:center;gap:.5rem;transform:translateY(100%);transition:transform .3s ease;z-index:2}
+    .mini-tile:hover .overlay{transform:translateY(0)}
+    .mini-caption{font-family:'Outfit',san8px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;display:inline-block}
+    /* Galerija + lightbox */
+    #galerija{background:var(--grey)}
+    .gallery-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+    .photo{position:relative;overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:#f3f3f3;opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+    .photo.visible{opacity:1;transform:translateY(0)}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease;cursor:pointer}
+    .photo:hover img{transform:scale(1.04)}
+    .lb-overlay{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:1000}
+    .lb-overlay.open{display:flex}
+    .lb-img{max-width:90vw;max-height:85vh;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+    .lb-btn,.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border:none;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer}
+    .lb-btn{top:24px;right:24px;transform:none}
+    .lb-prev{left:24px}
+    .lb-next{right:24px}
+    .lb-btn:hover,.lb-prev:hover,.lb-next:hover{background:rgba(255,255,255,.15)}
+    /* Kontakt */
+    #kontakt {
+      background: #111;  /* tamna pozadina */
+      color: #f1f1f1;    /* svetla slova da budu čitljiva */
+    }
+    #kontakt strong {
+      color: #fff;
+    }
+    #kontakt .icon-box {
+      background: #222;
+      border: 1px solid #444;
+      color: #f1f1f1;
+    }
+    .contact-info{color:var(--white);display:flex;flex-wrap:wrap;gap:2rem;justify-content:center}
+    .contact-item{display:flex;align-items:flex-start;gap:.75rem}
+    .contact-text{line-height:1.5;font-size:1rem}
+    footer{text-align:center;padding:2rem 1rem;font-size:.875rem;color:#777;background:#fff}
+    /* Responsive */
+    @media(max-width:768px){
+      .hero{height:300px}
+      .overlay{padding:0 1rem}
+      .overlay h1{font-size:1.4rem}
+      .overlay p{font-size:.9rem;margin-bottom:.75rem}
+      .overlay .btn{display:none}
+      nav ul{display:none;flex-direction:column;background:var(--primary);position:absolute;top:60px;right:1rem;padding:1rem;border-radius:6px;z-index:1000}
+      nav ul.open{display:flex}
+      .menu-toggle{display:flex}
+      .page-wrapper{margin:0}
+      .lb-prev{left:10px}.lb-next{right:10px}
+      .tri-tiles{grid-template-columns:repeat(2,1fr)}
+      .gallery-photos{grid-template-columns:repeat(2,1fr)}
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      height: 100%; /* neka bude visina hedera */
+    }
+    .logo img {
+      height: 100%;     /* da se prilagodi visini hedera */
+      width: auto;      /* čuva proporciju */
+      object-fit: contain;
+      margin: 0;        /* uklanja margine */
+      padding: 0;
+    }
+    header { --header-h: 64px; }                  /* desktop visina */
+    .nav-bar { height: var(--header-h); }
+    .logo { display:flex; align-items:center; }
+    .logo img { height: calc(var(--header-h) - 8px); display:block; } /* lep “padding” gore/dole */
+    /* Mobilno: centriraj logo; hamburger ostaje desno */
+    @media (max-width: 768px) {
+      header { --header-h: 56px; }
+      .nav-bar {
+        position: relative;
+        justify-content: center;                  /* centriramo sadržaj */
+        height: var(--header-h);
+      }
+      .logo {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);              /* logo tačno u sredini */
+        z-index: 2;
+      }
+      nav {
+        position: absolute;
+        right: 12px;
+        top: 50%;
+        transform: translateY(-50%);              /* hamburger vertikalno centriran */
+        z-index: 3;
+      }
+      .menu-toggle { display: flex; }             /* već imaš, ali neka stoji */
+      nav ul { display: none; }                   /* mobilni meni se otvara na klik */
+    }
+    .nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.2rem 1rem 0.5 0; /* gore 0, desno 1rem, dole 0, levo 0 */
+    height: 80px;        /* ili kolika ti je željena visina hedera */
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="nav-bar container">
+       <div class="logo">
+        <img src="img/logo.jpg" alt="Korzo kuhinja & bar logo">
+      </div>
+        <nav>
+          <div class="menu-toggle"><span></span><span></span><span></span></div>
+          <ul>
+            <li><a href="#about">O nama</a></li>
+            <li><a href="#meni">Meni</a></li>
+            <li><a href="#galerija">Galerija</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay reveal">
+          <h1>Dobro došli</h1>
+          <p>Korzo – vaš kutak za uživanje u hrani i društvu.</p>
+          <a href="#about" class="btn hero-btn">Pogledajte Meni</a>
+        </div>
+      </section>
+
+      <!-- O NAMA -->
+      <section id="about" class="reveal">
+        <h2 class="section-title">O nama</h2>
+        <div class="container">
+          <p>
+            Korzo postoji od 2021. godine i brzo je postao prepoznatljivo mesto u Užicu.
+            Naša ideja je jednostavna – ukusna hrana, odlična usluga i atmosfera u kojoj se ljudi osećaju opušteno.
+          </p>
+        </div>
+      </section>
+
+      <!-- MENI (tri kartice) -->
+      <section id="meni" class="reveal">
+        <h2 class="section-title">Meni</h2>
+        <div class="container">
+          <div class="tri-tiles">
+            <!-- POSNI MENI -->
+            <div class="mini-tile-card">
+              <a class="mini-tile" href="pdf/meni-jelovnik.pdf" target="_blank" rel="noopener"
+                 style="--bg:url('img/menu/menu-posni.jpg')" aria-label="Posni meni – otvori PDF">
+                <div class="overlay"><i class="fa-solid fa-fish" aria-hidden="true"></i> Pogledajte meni</div>
+              </a>
+              <div class="mini-caption">Posni meni</div>
+            </div>
+            <!-- JELOVNIK -->
+            <div class="mini-tile-card">
+              <a class="mini-tile" href="pdf/meni-jelovnik.pdf" target="_blank" rel="noopener"
+                 style="--bg:url('img/menu/menu-jelovnik.jpg')" aria-label="Jelovnik – otvori PDF">
+                <div class="overlay"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Pogledajte meni</div>
+              </a>
+              <div class="mini-caption">Jelovnik</div>
+            </div>
+            <!-- KARTA PIĆA -->
+            <div class="mini-tile-card">
+              <a class="mini-tile" href="pdf/meni-karta-pica.pdf" target="_blank" rel="noopener"
+                 style="--bg:url('img/menu/menu-karta-pica.jpg'); --fit: cover; --pos: 50% 30%;">
+                <div class="overlay"><i class="fa-solid fa-martini-glass"></i> Pogledajte meni</div>
+              </a>
+              <div class="mini-caption">Karta pića</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERIJA -->
+      <section id="galerija" class="reveal">
+        <h2 class="section-title">Galerija</h2>
+        <div class="container gallery-photos">
+          <figure class="photo"><a href="img/galerija-1.jpg" class="lb"><img src="img/galerija-1.jpg" alt="Restoran Korzo Užice – srpska kuhinja i prijatan ambijent" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-2.jpg" class="lb"><img src="img/galerija-2.jpg" alt="Korzo kuhinja & bar – detalj unutrašnjeg prostora u Užicu" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-3.jpg" class="lb"><img src="img/galerija-3.jpg" alt="Restoran Korzo Užice – enterijer sa stolovima i ambijentom" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-4.jpg" class="lb"><img src="img/galerija-4.jpg" alt="Korzo Užice – sto postavljen za ručak" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-5.jpg" class="lb"><img src="img/galerija-5.jpg" alt="Korzo kuhinja & bar – moderna atmosfera i dizajn enterijera" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-6.jpg" class="lb"><img src="img/galerija-6.jpg" alt="Restoran Korzo Užice – tradicionalna srpska kuhinja" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-7.jpg" class="lb"><img src="img/galerija-7.jpg" alt="Korzo Užice – detalj šanka i pića" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-8.jpg" class="lb"><img src="img/galerija-8.jpg" alt="Korzo kuhinja & bar – pogled na ambijent restorana" loading="lazy"></a></figure>
+          <figure class="photo"><a href="img/galerija-9.jpg" class="lb"><img src="img/galerija-9.jpg" alt="Restoran Korzo Užice – enterijer i atmosfera za goste" loading="lazy"></a></figure>
+        </div>
+      </section>
+
+      <!-- KONTAKT -->
+      <section id="kontakt" class="reveal" style="font-family:'Playfair Display',serif;">
+        <h2 class="section-title">Kontakt i lokacija</h2>
+        <div class="container contact-info" style="display:flex;flex-wrap:wrap;gap:2rem;justify-content:center">
+          <div style="flex:1 1 200px;">
+            <div class="contact-item">
+              <span class="icon-box">📍</span>
+              <div class="contact-text"><strong>Adresa</strong><br>Dimitrija Tucovica 64, Uzice 31000</div>
+            </div>
+          </div>
+          <div style="flex:1 1 200px;">
+            <div class="contact-item">
+              <span class="icon-box">☎️</span>
+              <div class="contact-text"><strong>Telefon</strong><br>(+381) 64 3333653</div>
+            </div>
+          </div>
+          <div style="flex:1 1 200px;">
+            <div class="contact-item">
+              <span class="icon-box">📧</span>
+              <div class="contact-text"><strong>Email</strong><br>info@korzo.rs</div>
+            </div>
+          </div>
+          <div style="flex:1 1 200px;">
+            <div class="contact-item">
+              <span class="icon-box">🕒</span>
+              <div class="contact-text"><strong>Radno vreme</strong><br>Pon–Pet: 07:00 – 00:00<br>Subota: 08:00 – 01:00<br>Nedelja: 08:00 – 00:00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="container" style="margin-top:2rem;display:flex;justify-content:center">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2876.978234535822!2d19.8406749!3d43.856279799999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4759d3fdc421309d%3A0x272609dbdd9ca9fa!2sKorzo%20%E2%80%93%20Kuhinja%20%26%20Bar!5e0!3m2!1ssr!2srs!4v1754152582309!5m2!1ssr!2srs"
+                  width="100%" height="450" style="border:0" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div style="margin-top:2rem;display:flex;justify-content:center;gap:1rem;flex-wrap:wrap">
+          <a href="tel:0643333653" class="btn" style="display:flex;align-items:center;gap:8px">📞 <span>Pozovi odmah</span></a>
+          <a href="https://www.instagram.com/korzoue" target="_blank" class="btn" style="background:#000;display:flex;align-items:center;gap:8px">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" style="width:18px;height:18px"> <span>Instagram</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Корзо кухиња & бар. Sva prava zadržana.</p>
+    </footer>
+  </div>
+
+  <!-- JS: mobilni meni, hero parallax, reveal, galerija lightbox + stagger -->
+  <script>
+    // Mobilni meni
+    (function(){
+      const toggle=document.querySelector('.menu-toggle');
+      const menu=document.querySelector('nav ul');
+      if(!toggle||!menu) return;
+      toggle.addEventListener('click',()=>menu.classList.toggle('open'));
+      menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.classList.remove('open')));
+    })();
+
+    // Hero parallax (background-position)
+    (function(){
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if(reduce) return;
+      const hero = document.querySelector('.hero-bg'); if(!hero) return;
+      const onScroll=()=>{
+        const y = Math.min((window.scrollY||0)*0.08, 60);
+        hero.style.setProperty('--y', y+'px');
+      };
+      onScroll();
+      let ticking=false;
+      window.addEventListener('scroll',()=>{ if(!ticking){ requestAnimationFrame(()=>{onScroll();ticking=false}); ticking=true }},{passive:true});
+    })();
+
+    // Reveal na scroll (sekcije + galerija stagger)
+    (function(){
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const reveals = document.querySelectorAll('.reveal');
+      const photosWrap = document.querySelector('#galerija .gallery-photos');
+      const photos = photosWrap ? Array.from(photosWrap.querySelectorAll('.photo')) : [];
+
+      // Sekcije
+      const io1 = new IntersectionObserver((ents)=>{
+        ents.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); io1.unobserve(e.target);} });
+      },{threshold:0.15});
+      reveals.forEach(el=>io1.observe(el));
+
+      // Galerija stagger (po koloni)
+      if(photosWrap && photos.length){
+        const getCols = ()=> (getComputedStyle(photosWrap).gridTemplateColumns.split(' ').length || 1);
+        const io2 = new IntersectionObserver((ents)=>{
+          const cols = getCols();
+          ents.forEach(e=>{
+            if(e.isIntersecting){
+              const idx = photos.indexOf(e.target);
+              const delay = (idx % cols) * 120; // 0,120,240...
+              e.target.style.transitionDelay = delay+'ms';
+              e.target.classList.add('visible');
+              io2.unobserve(e.target);
+            }
+          });
+        },{threshold:0.12});
+        photos.forEach(el=>io2.observe(el));
+        if(!reduce){
+          let rAF;
+          window.addEventListener('resize',()=>{
+            cancelAnimationFrame(rAF);
+            rAF = requestAnimationFrame(()=>{
+              const cols = getCols();
+              photos.forEach((el,i)=>{
+                if(!el.classList.contains('visible')){
+                  el.style.transitionDelay = ((i%cols)*120)+'ms';
+                }
+              });
+            });
+          },{passive:true});
+        }
+      }
+    })();
+
+    // Lightbox sa prev/next i tastaturom
+    (function(){
+      const links = Array.prototype.slice.call(document.querySelectorAll('#galerija a.lb'));
+      if(!links.length) return;
+
+      const overlay = document.createElement('div'); overlay.className='lb-overlay';
+      const btnClose = document.createElement('button'); btnClose.className='lb-btn'; btnClose.setAttribute('aria-label','Zatvori'); btnClose.textContent='✕';
+      const btnPrev = document.createElement('button'); btnPrev.className='lb-prev'; btnPrev.setAttribute('aria-label','Prethodna'); btnPrev.textContent='‹';
+      const btnNext = document.createElement('button'); btnNext.className='lb-next'; btnNext.setAttribute('aria-label','Sledeća'); btnNext.textContent='›';
+      const imgEl = document.createElement('img'); imgEl.className='lb-img'; imgEl.alt='';
+
+      overlay.append(btnClose, btnPrev, imgEl, btnNext);
+      document.body.appendChild(overlay);
+
+      const sources = links.map(a=>a.getAttribute('href'));
+      let idx = 0;
+
+      function openAt(i){ idx=(i+sources.length)%sources.length; imgEl.src=sources[idx]; overlay.classList.add('open'); document.body.style.overflow='hidden'; }
+      function closeLB(){ overlay.classList.remove('open'); imgEl.src=''; document.body.style.overflow=''; }
+      const prev = ()=>openAt(idx-1);
+      const next = ()=>openAt(idx+1);
+
+      links.forEach((a,i)=>a.addEventListener('click',e=>{ e.preventDefault(); openAt(i); }));
+      btnClose.addEventListener('click',closeLB);
+      btnPrev.addEventListener('click',prev);
+      btnNext.addEventListener('click',next);
+      overlay.addEventListener('click',e=>{ if(e.target===overlay) closeLB(); });
+      window.addEventListener('keydown',e=>{
+        if(!overlay.classList.contains('open')) return;
+        if(e.key==='Escape') closeLB();
+        if(e.key==='ArrowLeft') prev();
+        if(e.key==='ArrowRight') next();
+      });
+    })();
+  </script>
+</body>
+</html>
