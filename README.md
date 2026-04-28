@@ -5,7 +5,7 @@ A modern static website for a traditional Serbian restaurant.
 ##  Technologies
 - HTML
 - CSS
-- JS
+- JavaScript
 
 ## Live Demo
 https://username.github.io/korzo-restaurant/
