@@ -8,7 +8,7 @@ A modern static website for a traditional Serbian restaurant.
 - JavaScript
 
 ## Live
-- https://USERNAME.github.io/korzo-restaurant/
+- https://matijaristanov1c.github.io/korzo-restaurant/
 
 ## Features
 - Responsive design
